@@ -1,0 +1,20 @@
+{
+  "name": "ww-tooltip-official",
+  "version": "1.0.0",
+  "description": "Modern tooltip component for WeWeb applications",
+  "main": "index.js",
+  "scripts": {
+    "serve": "weweb serve",
+    "build": "weweb build"
+  },
+  "keywords": [
+    "weweb",
+    "tooltip",
+    "component"
+  ],
+  "author": "Stanislas Korner",
+  "license": "MIT",
+  "devDependencies": {
+    "@weweb/cli": "^1.0.0"
+  }
+}
